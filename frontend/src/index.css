@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+*{
+  padding: 0;
+  margin: 0;
+}
+html, body{
+  background-color: rgb(23, 23, 23);
+  color: white;
+  margin: auto;
+  text-align: center;
+}
